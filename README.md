@@ -62,8 +62,7 @@ motto:     "Code that you'll still understand in 6 months."
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Kandiedel&show_icons=true&count_private=true&hide_border=true&title_color=E5E5E5&icon_color=E5E5E5&text_color=9e9e9e&bg_color=0d1117" alt="GitHub Stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kandiedel&layout=compact&hide_border=true&title_color=E5E5E5&text_color=9e9e9e&bg_color=0d1117" alt="Top Languages" />
+<img height="180" src="https://github-readme-stats-ruddy-three-43.vercel.app/api/top-langs/?username=Kandiedel&layout=compact&hide_border=true&title_color=E5E5E5&text_color=9e9e9e&bg_color=0d1117" alt="Top Languages" />
 
 <br/>
 
